@@ -1,0 +1,105 @@
+# Turkish translate for Quake-Mode extension.
+# Quake-Mode eklentisi için Türkçe çeviri.
+# Copyright (C) 2021 COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# <mtaha1905@yandex.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-10-24 20:44+0300\n"
+"Last-Translator: Muhammed Taha <mtaha1905@yandex.com>\n"
+"Language: Turkish \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: quake-mode@repsac-by.github.com/prefs.js:44
+msgid "Icon"
+msgstr "kon"
+
+#: quake-mode@repsac-by.github.com/prefs.js:52
+msgid "Minimize on focus out"
+msgstr "Baka bir yere odaklanldnda terminali klt"
+
+#: quake-mode@repsac-by.github.com/prefs.js:60
+msgid "Hide from Overview"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:68
+msgid "Always on Top"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:78
+msgid "Width - %"
+msgstr "Genilik (yzde - %)"
+
+#: quake-mode@repsac-by.github.com/prefs.js:88
+msgid "Height - %"
+msgstr "Ykseklik (yzde - %)"
+
+#: quake-mode@repsac-by.github.com/prefs.js:95
+msgid "Left"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:96
+msgid "Right"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:97
+msgid "Center"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:126
+msgid "Horizontal align"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:134
+msgid "Top"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:135
+msgid "Bottom"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:164
+msgid "Vertical align"
+msgstr ""
+
+#: quake-mode@repsac-by.github.com/prefs.js:210
+msgid "Monitor"
+msgstr "Monitr"
+
+#: quake-mode@repsac-by.github.com/prefs.js:220
+msgid "Animation time - s"
+msgstr "Animasyon sresi (saniye - s)"
+
+#: quake-mode@repsac-by.github.com/prefs.js:242
+msgid "Toggle"
+msgstr "Kapat/A"
+
+#: quake-mode@repsac-by.github.com/prefs.js:254
+msgid "Action"
+msgstr "Eylem"
+
+#: quake-mode@repsac-by.github.com/prefs.js:259
+msgid "Shortcut Key"
+msgstr "Ksayol Tuu"
+
+#: quake-mode@repsac-by.github.com/prefs.js:264
+msgid "Application"
+msgstr "Uygulama"
+
+#: quake-mode@repsac-by.github.com/prefs.js:355
+msgid "Main"
+msgstr "Ana"
+
+#: quake-mode@repsac-by.github.com/prefs.js:356
+msgid "Accelerators"
+msgstr "Ksayollar"
+
+#: quake-mode@repsac-by.github.com/indicator.js:48
+msgid "Settings"
+msgstr ""
